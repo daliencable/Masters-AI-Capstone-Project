@@ -2,7 +2,7 @@
 
 DSCI 598 Capstone, Maryville University
 
-This project lokds at whether adding social determinants of health (SDoH), such as income, education, food security and access to care, improves the prediction of diabetes beyond clinical measures alone. It uses NHANES data (2013 to 2018) and compares four model types (logistic regression, decision tree, random forest and neural network), each built on clinical features only and on clinical + SDoH features.
+This project examines whether adding social determinants of health (SDoH), such as income, education, food security and access to care, improves the prediction of diabetes beyond clinical measures alone. It uses NHANES data (2013 to 2018) and compares four model types (logistic regression, decision tree, random forest and neural network), each built on clinical features only and on clinical + SDoH features.
 
 ## Start here
 
